@@ -60,7 +60,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 **Precondizioni:** 
 
-	* Una partita deve essere iniziata e nel turno del Giocatore che, per poter attaccare, deve avere sul territorio attaccante un numero di Carrarmati maggiore di 1.
+	* Una partita deve essere iniziata e il Giocatore di turno per poter attaccare deve avere sul territorio attaccante un numero di Carrarmati maggiore di uno.
 
 	* Il territorio dal quale il Giocatore vuole attaccare deve confinare con quello attaccato, il quale deve appartenere ad un Giocatore avversario.
 
