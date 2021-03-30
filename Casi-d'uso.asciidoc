@@ -3,7 +3,7 @@
 
 **Scopo:** Giocare una partita a Risiko
 
-**Livello:** User
+**Livello:** Utente
 
 **Attore principale**: Giocatore
 
@@ -44,7 +44,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 **Scopo:** Meccaniche d’attacco
 
-**Livello:** User
+**Livello:** Utente
 
 **Attore Principale:** Giocatore attaccante
 
