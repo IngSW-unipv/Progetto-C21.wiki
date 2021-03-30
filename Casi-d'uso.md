@@ -1,5 +1,5 @@
 # Use Case 1: Partita Risiko
- Scope: Giocare una partita a Risiko
+## Scope: Giocare una partita a Risiko
 ## Level: User
 ## Primary Actor: Giocatore
 
@@ -11,10 +11,10 @@
 5.	Secondo un dato ordine, un Player svolge il proprio turno:
 
 
-a.	Il giocatore posiziona i carrarmati bonus che ha ricevuto all’inizio del proprio turno.
-b.	Il giocatore decide se dichiarare un attacco. (Ripetere questo punto fino a quando il giocatore decide di terminare la fase d’attacco oppure non possiede più territori con un numero di carrarmati superiore a 1 e confinanti con un territorio nemico).
-c.	Il giocatore decide se spostare, una volta per turno, un numero a sua scelta di carrarmati da un suo territorio ad un altro suo territorio, confinante con il precedente.
-d.	Se durante il turno il giocatore ha conquistato almeno un territorio, allora guadagna una carta.
-e.	Il giocatore passa il turno al giocatore successivo.
+*a.	Il giocatore posiziona i carrarmati bonus che ha ricevuto all’inizio del proprio turno.
+*b.	Il giocatore decide se dichiarare un attacco. (Ripetere questo punto fino a quando il giocatore decide di terminare la fase d’attacco oppure non possiede più territori con un numero di carrarmati superiore a 1 e confinanti con un territorio nemico).
+*c.	Il giocatore decide se spostare, una volta per turno, un numero a sua scelta di carrarmati da un suo territorio ad un altro suo territorio, confinante con il precedente.
+*d.	Se durante il turno il giocatore ha conquistato almeno un territorio, allora guadagna una carta.
+*e.	Il giocatore passa il turno al giocatore successivo.
 
 Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obiettivo.
