@@ -88,3 +88,33 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
   6.	Un Territorio viene conquistato quando l’attaccato perde tutti i Carrarmati presenti su esso.
 
+# Caso d'uso 3: Utilizzo dei bonus
+
+**Scopo:** Ottenere Carrarmati bonus
+
+**Livello:** Utente
+
+**Attore Principale:** Giocatore
+
+**Stakeholders and Interessi:**
+   
+   * Giocatore
+
+   * Carrarmati
+
+   * Carte
+
+**Precondizioni:** 
+
+	* Una partita deve essere iniziata e nel turno del determinato Giocatore, esso deve avere 3 Carte con lo stesso simbolo o 3 Carte con simboli diversi o un jolly e due Carte con lo stesso simbolo
+
+**Postcondizioni:** 
+
+        * Se un Giocatore ha 3 Carte valide ottiene un numero di Carrarmati corrispondente alla combinazione
+
+
+
+
+
+
+
