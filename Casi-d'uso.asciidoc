@@ -74,7 +74,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
  1.	Il Giocatore attaccante dichiara il numero Carrarmati con cui vuole attaccare. Questo numero deve essere compreso tra 1 e 3 e non deve superare il numero di Carrarmati presenti sul territorio attaccante meno uno.
 
- 2.	Il Giocatore attaccato dichiara il numero di Carrarmati con cui vuole difendersi, numero che deve essere compreso tra 1 e 3, senza superare il numero di Carrarmati presenti sul territorio attaccato.
+ 2.	Il Giocatore attaccato si difende con il numero massimo di Carrarmati possibile, numero che deve essere compreso tra 1 e 3, senza superare il numero di Carrarmati presenti sul territorio attaccato.
 
  3.	Il Giocatore attaccante lancia tanti dadi quanti sono i Carrarmati con cui attacca ed il risultato dei dadi viene messo in ordine decrescente.
 
