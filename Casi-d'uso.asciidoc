@@ -107,11 +107,11 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 **Precondizioni:** 
 
 	* Una partita deve essere iniziata e all'inizio del turno del Giocatore, se esso possiede almeno 3 Carte che corrispondono a una di queste combinazioni: 
-                  * Con 3 Carte con simbolo cannoni si ottengono 4 Carrarmati bonus.
-                  * Con 3 Carte con simbolo fanti si ottengono 6 Carrarmati bonus.
-                  * Con 3 Carte con simbolo cavalieri si ottengono 8 Carrarmati bonus.
-                  * Con 3 Carte con simboli diversi (fante, cavaliere e cannone) si ottengono 10 Carrarmati bonus.
-                  * Con 2 Carte con lo stesso simbolo e 1 jolly si ottengono 12 Carrarmati bonus.
+                   . Con 3 Carte con simbolo cannoni si ottengono 4 Carrarmati bonus.
+                   . Con 3 Carte con simbolo fanti si ottengono 6 Carrarmati bonus.
+                   . Con 3 Carte con simbolo cavalieri si ottengono 8 Carrarmati bonus.
+                   . Con 3 Carte con simboli diversi (fante, cavaliere e cannone) si ottengono 10 Carrarmati bonus.
+                   . Con 2 Carte con lo stesso simbolo e 1 jolly si ottengono 12 Carrarmati bonus.
 
 **Postcondizioni:** 
 
