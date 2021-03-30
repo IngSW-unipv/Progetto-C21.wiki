@@ -9,6 +9,8 @@
 
 **Precondizioni**: I giocatori per una partita devono essere minimo 3 e massimo 6. Nel caso non ci fossero abbastanza Giocatori verranno inserite una o più IA.
 
+**Postcondizioni**: La partita termina e vengono visualizzati il nome del vincitore, il suo obiettivo e la classifica dei Player che hanno partecipato alla partita.
+
 
 **Scenario principale di successo**:
 
@@ -69,7 +71,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 	* Vengono eliminati dal gioco i Carrarmati perdenti, sia che appartengano al Giocatore attaccante sia che appartengano al Giocatore difendente.
 
-**Main Success Scenario:**
+**Scenario principale di successo:**
 
  1.	Il Giocatore attaccante dichiara il numero Carrarmati con cui vuole attaccare. Questo numero deve essere compreso tra 1 e 3 e non deve superare il numero di Carrarmati presenti sul territorio attaccante meno uno.
 
