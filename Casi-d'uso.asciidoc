@@ -60,7 +60,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 **Precondizioni:** 
 
-	* Una partita deve essere iniziata e nel turno del determinato Giocatore che, per poter attaccare, deve avere sul territorio attaccante un numero di Carrarmati maggiore di 1.
+	* Una partita deve essere iniziata e nel turno del Giocatore che, per poter attaccare, deve avere sul territorio attaccante un numero di Carrarmati maggiore di 1.
 
 	* Il territorio dal quale il Giocatore vuole attaccare deve confinare con quello attaccato, il quale deve appartenere ad un Giocatore avversario.
 
@@ -106,7 +106,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 **Precondizioni:** 
 
-	* Una partita deve essere iniziata e nel turno del determinato Giocatore, esso deve avere almeno 3 Carte che devono corrispondere a una di queste combinazioni: 
+	* Una partita deve essere iniziata e nel turno del Giocatore, esso deve avere almeno 3 Carte che devono corrispondere a una di queste combinazioni: 
               * Con 3 Carte con simbolo cannoni si ottengono 4 Carrarmati bonus.
               * Con 3 Carte con simbolo fanti si ottengono 6 Carrarmati bonus.
               * Con 3 Carte con simbolo cavalieri si ottengono 8 Carrarmati bonus.
@@ -115,7 +115,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 **Postcondizioni:** 
 
-        * Se un Giocatore ha 3 Carte valide ottiene un numero di Carrarmati corrispondente alla combinazione.
+        * Il Giocatore ottiene il numero di Carrarmati corrispondente alla combinazione.
 
 **Scenario principale di successo**:
 
