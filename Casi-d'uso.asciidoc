@@ -7,7 +7,7 @@
 
 **Primary Actor**: Giocatore
 
- **Requisiti**: I giocatori per una partita devono essere minimo 3 e massimo 6. Nel caso non ci fossero abbastanza Giocatori verranno inserite una o più IA.
+**Requisiti**: I giocatori per una partita devono essere minimo 3 e massimo 6. Nel caso non ci fossero abbastanza Giocatori verranno inserite una o più IA.
 
 
 **Main Success Scenario**:
