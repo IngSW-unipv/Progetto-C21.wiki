@@ -9,7 +9,7 @@
 
 **Precondizioni**: I giocatori per una partita devono essere minimo 3 e massimo 6. Nel caso non ci fossero abbastanza Giocatori verranno inserite una o più IA.
 
-**Postcondizioni**: La partita termina e vengono visualizzati il nome del vincitore, il suo obiettivo e la classifica dei Player che hanno partecipato alla partita.
+**Postcondizioni**: La partita termina e vengono visualizzati il nome del vincitore, il suo obiettivo e la classifica dei Giocatori che hanno partecipato alla partita.
 
 
 **Scenario principale di successo**:
@@ -19,7 +19,6 @@
  2.	Ad ogni avversario viene assegnato un colore diverso.
 
  3.	Vengono assegnati territori, obiettivi e numero di carrarmati tra i giocatori.
-
 
  4.	Viene casualmente scelto un giocatore che inizia il gioco ed assegnato un ordine per i successivi.
 
