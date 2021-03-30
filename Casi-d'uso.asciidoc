@@ -37,3 +37,53 @@
 
 
 Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obiettivo.
+
+
+# Caso d'uso 2: Fase d'attacco
+
+**Scopo:** Meccaniche d’attacco
+
+**Livello:** User
+
+**Attore Principale:** Giocatore attaccante
+
+**Stakeholders and Interessi:**
+
+	* Giocatori
+
+	* Territori
+
+	* Carrarmati
+
+	* Dadi
+
+**Precondizioni:** 
+
+	* Una partita deve essere iniziata e nel turno del determinato Giocatore che, per poter attaccare, deve avere sul territorio attaccante un numero di Carrarmati maggiore di 1.
+
+	* Il territorio dal quale il Giocatore vuole attaccare deve confinare con quello attaccato, il quale deve appartenere ad un Giocatore avversario.
+
+**Postcondizioni:**
+
+	* In caso di conquista di un territorio avversario, il Giocatore sposta un numero di Carrarmati compreso tra “il numero di Carrarmati con cui ha attaccato” e “il numero di Carrarmati presenti sul territorio attaccante – 1”.
+
+	* Vengono eliminati dal gioco i Carrarmati perdenti, sia che appartengano al Giocatore attaccante sia che appartengano al Giocatore difendente.
+
+**Main Success Scenario:**
+
+ 1.	Il Giocatore attaccante dichiara il numero Carrarmati con cui vuole attaccare. Questo numero deve essere compreso tra 1 e 3 e non deve superare il numero di Carrarmati presenti sul territorio attaccante meno uno.
+
+ 2.	Il Giocatore attaccato dichiara il numero di Carrarmati con cui vuole difendersi, numero che deve essere compreso tra 1 e 3, senza superare il numero di Carrarmati presenti sul territorio attaccato.
+
+ 3.	Il Giocatore attaccante lancia tanti dadi quanti sono i Carrarmati con cui attacca ed il risultato dei dadi viene messo in ordine decrescente.
+
+ 4.	Il Giocatore attaccato lancia tanti dadi quanti sono i Carrarmati con cui si difende ed il risultato dei dadi viene messo in ordine decrescente.
+
+ 5.	I dadi vengono confrontati a coppie attaccante-attaccato, seguendo l’ordine precedentemente assegnato. Le coppie formate saranno pari al numero minore dei dadi lanciati.
+
+	* L’attaccante vince il confronto solo se il risultato del suo lancio è maggiore di quello dell’attaccato ed in questo caso l’attaccato perde un Carrarmato.
+
+	* L’attaccante perde il confronto solo se il risultato del suo lancio è minore o uguale a quello dell’attaccato ed in questo caso l’attaccante perde un Carrarmato.
+
+  6.	Un Territorio viene conquistato quando l’attaccato perde tutti i Carrarmati presenti su esso.
+
