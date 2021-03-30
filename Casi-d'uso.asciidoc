@@ -1,16 +1,16 @@
 
-# Use Case 1: Partita Risiko
+# Caso d'uso 1: Partita Risiko
 
-**Scope:** Giocare una partita a Risiko
+**Scopo:** Giocare una partita a Risiko
 
-**Level:** User
+**Livello:** User
 
-**Primary Actor**: Giocatore
+**Attore principale**: Giocatore
 
 **Precondizioni**: I giocatori per una partita devono essere minimo 3 e massimo 6. Nel caso non ci fossero abbastanza Giocatori verranno inserite una o più IA.
 
 
-**Main Success Scenario**:
+**Scenario principale di successo**:
 
  1.	All’inizio di un nuovo gioco si inserisce il numero di avversari.
 
