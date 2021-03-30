@@ -1,6 +1,7 @@
 ### Use case 1: Risiko
-**Scope:** giocare una partita a Risiko
 
-**Level:** user
+**Scope:** Giocare una partita a Risiko
 
-**Primary actor:** player
+**Level:** User
+
+**Primary actor:** Player
