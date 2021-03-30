@@ -66,7 +66,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 **Postcondizioni:**
 
-	* In caso di conquista di un territorio avversario, il Giocatore sposta un numero di Carrarmati compreso tra “il numero di Carrarmati con cui ha attaccato” e “il numero di Carrarmati presenti sul territorio attaccante – 1”.
+	* In caso di conquista di un territorio avversario, il Giocatore sposta un numero di Carrarmati compreso tra “il numero di Carrarmati con cui ha attaccato” e “il numero di Carrarmati presenti sul territorio attaccante meno uno”.
 
 	* Vengono eliminati dal gioco i Carrarmati perdenti, sia che appartengano al Giocatore attaccante sia che appartengano al Giocatore difendente.
 
@@ -82,9 +82,9 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
  5.	I dadi vengono confrontati a coppie attaccante-attaccato, seguendo l’ordine precedentemente assegnato. Le coppie formate saranno pari al numero minore dei dadi lanciati.
 
-	* L’attaccante vince il confronto solo se il risultato del suo lancio è maggiore di quello dell’attaccato ed in questo caso l’attaccato perde un Carrarmato.
+	* L’attaccante vince lo scontro solo se il risultato del suo lancio è maggiore di quello dell’attaccato ed in questo caso l’attaccato perde un Carrarmato.
 
-	* L’attaccante perde il confronto solo se il risultato del suo lancio è minore o uguale a quello dell’attaccato ed in questo caso l’attaccante perde un Carrarmato.
+	* L’attaccante perde lo scontro solo se il risultato del suo lancio è minore o uguale a quello dell’attaccato ed in questo caso l’attaccante perde un Carrarmato.
 
   6.	Un Territorio viene conquistato quando l’attaccato perde tutti i Carrarmati presenti su esso.
 
