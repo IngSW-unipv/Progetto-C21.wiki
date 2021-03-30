@@ -48,7 +48,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 **Attore Principale:** Giocatore attaccante
 
-**Stakeholders and Interessi:**
+**Stakeholders e Interessi:**
 
 	* Giocatori
 
@@ -96,7 +96,7 @@ Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obi
 
 **Attore Principale:** Giocatore
 
-**Stakeholders and Interessi:**
+**Stakeholders e Interessi:**
    
    * Giocatore
 
