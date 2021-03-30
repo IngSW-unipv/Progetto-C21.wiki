@@ -1,0 +1,34 @@
+
+# Use Case 1: Partita Risiko
+
+**Scope:** Giocare una partita a Risiko
+
+**Level:** User
+
+**Primary Actor**: Giocatore
+
+**Main Success Scenario**:
+
+ 1.	All’inizio di un nuovo gioco si inserisce il numero di avversari.
+
+ 2.	Ad ogni avversario viene assegnato un colore diverso.
+
+ 3.	Vengono assegnati territori, obiettivi e numero di carrarmati tra i giocatori.
+
+
+ 4.	Viene casualmente scelto un giocatore che inizia il gioco ed assegnato un ordine per i successivi.
+
+ 5.	Il giocatore svolge il proprio turno:
+
+ a.	Il giocatore posiziona i carrarmati bonus che ha ricevuto all’inizio del proprio turno.
+
+ b.	Il giocatore decide se dichiarare un attacco. (Ripetere questo punto fino a quando il giocatore decide di terminare la fase d’attacco oppure non possiede più territori con un numero di carrarmati superiore a 1 e confinanti con un territorio nemico).
+
+ c.	Il giocatore decide se spostare, una volta per turno, un numero a sua scelta di carrarmati da un suo territorio ad un altro suo territorio, confinante con il precedente.
+
+ d.	Se durante il turno il giocatore ha conquistato almeno un territorio, allora guadagna una carta.
+
+ e.	Il giocatore passa il turno al giocatore successivo.
+
+
+Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obiettivo.
