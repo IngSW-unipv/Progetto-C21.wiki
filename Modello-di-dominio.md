@@ -1,1 +1,1 @@
-![](images/DiagrammadiClasse.jpg)
+![](https://raw.githubusercontent.com/IngSW-unipv/Progetto-C21/main/images/DiagrammadiClasse.jpg)
