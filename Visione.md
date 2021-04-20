@@ -1,0 +1,1 @@
+Realizzazione di un progetto che preveda l'implementazione di una partita a Risiko tra più giocatori. Verrà realizzata un interfaccia grafica per la realizzazione della mappa e delle carte.
