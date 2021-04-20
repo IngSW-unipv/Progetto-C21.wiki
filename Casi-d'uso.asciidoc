@@ -1,125 +1,120 @@
 
-# Caso d'uso 1: Partita Risiko
+# Use Case 1: Risiko Game
 
-**Scopo:** Giocare una partita a Risiko
+**Scope:** Giocare una partita a Risiko
 
-**Livello:** Utente
+**Level:** User
 
-**Attore principale**: Giocatore
+**Primary Actor**: Player
 
-**Precondizioni**: I giocatori per una partita devono essere minimo 3 e massimo 6. Nel caso non ci fossero abbastanza Giocatori verranno inserite una o più IA.
+**Preconditions**: I Player per una partita devono essere minimo 3 e massimo 6. Nel caso non ci fossero abbastanza Player verranno inserite una o più IA.
 
-**Postcondizioni**: La partita termina e vengono visualizzati il nome del vincitore, il suo obiettivo e la classifica dei Giocatori che hanno partecipato alla partita.
-
-
-**Scenario principale di successo**:
-
- 1.	All’inizio di un nuovo gioco si inserisce il numero di avversari.
-
- 2.	Ad ogni avversario viene assegnato un colore diverso.
-
- 3.	Vengono assegnati territori, obiettivi e numero di carrarmati tra i giocatori.
-
- 4.	Viene casualmente scelto un giocatore che inizia il gioco ed assegnato un ordine per i successivi.
-
- 5.	Il giocatore svolge il proprio turno:
-
- a.	Il giocatore posiziona i carrarmati bonus che ha ricevuto all’inizio del proprio turno.
- b.	Il giocatore decide se utilizzare gli eventuali bonus ottenuti con la combinazione di 3 carte.
-
- c.	Il giocatore decide se dichiarare un attacco. (Ripetere questo punto fino a quando il giocatore decide di terminare la fase d’attacco oppure non possiede più territori con un numero di carrarmati superiore a 1 e confinanti con un territorio nemico).
-
- d.	Il giocatore decide se spostare, una volta per turno, un numero a sua scelta di carrarmati da un suo territorio ad un altro suo territorio, confinante con il precedente.
-
- e.	Se durante il turno il giocatore ha conquistato almeno un territorio, allora guadagna una carta.
-
- f.	Il giocatore passa il turno al giocatore successivo.
+**Postconditions**: La partita termina e vengono visualizzati il nome del vincitore, la sua Mission e la classifica dei Player che hanno partecipato alla partita.
 
 
+**Main Success Scenario**:
 
-Ripetere il passo 5 fino a che un giocatore vince, raggiungendo così il suo obiettivo.
+ 1.	All’inizio di un nuovo gioco si inserisce il numero di Player.
+
+ 2.	Ad ogni Player viene assegnato un colore diverso.
+
+ 3.	Vengono assegnati territori, obiettivi e numero di carrarmati tra i Player.
+
+ 4.	Viene casualmente scelto un Player che inizia il gioco ed assegnato un ordine per i successivi.
+
+ 5.	Il Player svolge il proprio turno:
+
+ a.	Il Player posiziona i carrarmati bonus che ha ricevuto all’inizio del proprio turno.
+ b.	Il Player decide se utilizzare gli eventuali bonus ottenuti con la combinazione di 3 Cards.
+
+ c.	Il Player decide se dichiarare un attacco. (Ripetere questo punto fino a quando il Player decide di terminare la fase d’attacco oppure non possiede più Territory con un numero di carrarmati superiore a 1 e confinanti con un Territory nemico).
+
+ d.	Il Player decide se spostare, una volta per turno, un numero a sua scelta di carrarmati da un suo Territory ad un altro suo Territory, confinante con il precedente.
+
+ e.	Se durante il turno il Player ha conquistato almeno un Territory, allora guadagna una Card.
+
+ f.	Il Player passa il turno al Player successivo.
 
 
-# Caso d'uso 2: Fase d'attacco
 
-**Scopo:** Meccaniche d’attacco
+Ripetere il passo 5 fino a che un Player vince, raggiungendo così la sua Mission.
 
-**Livello:** Utente
+# Use Case 2: Attacking Phase
 
-**Attore Principale:** Giocatore attaccante
+**Scope:** Meccaniche d’attacco
 
-**Stakeholders e Interessi:**
+**Level:** User
 
-	* Giocatori
+**Primary Actor:** Player
 
-	* Territori
+**Stakeholders e Interests:**
 
-	* Carrarmati
+	* Player
 
-	* Dadi
+	* Territory
 
-**Precondizioni:** 
+	* Die
 
-	* Una partita deve essere iniziata e il Giocatore di turno per poter attaccare deve avere sul territorio attaccante un numero di Carrarmati maggiore di uno.
+**Preconditions:** 
 
-	* Il territorio dal quale il Giocatore vuole attaccare deve confinare con quello attaccato, il quale deve appartenere ad un Giocatore avversario.
+	* Una partita deve essere iniziata e il Player di turno per poter attaccare deve avere sul Territory attaccante un numero di carrarmati maggiore di uno.
 
-**Postcondizioni:**
+	* Il Territory dal quale il Player vuole attaccare deve confinare con quello attaccato, il quale deve appartenere ad un Player avversario.
 
-	* In caso di conquista di un territorio avversario, il Giocatore sposta un numero di Carrarmati compreso tra “il numero di Carrarmati con cui ha attaccato” e “il numero di Carrarmati presenti sul territorio attaccante meno uno”.
+**Postconditions:**
 
-	* Vengono eliminati dal gioco i Carrarmati perdenti, sia che appartengano al Giocatore attaccante sia che appartengano al Giocatore difendente.
+	* In caso di conquista di un Territory avversario, il Player sposta un numero di carrarmati compreso tra “il numero di carrarmati con cui ha attaccato” e “il numero di carrarmati presenti sul Territory attaccante meno uno”.
 
-**Scenario principale di successo:**
+	* Vengono eliminati dal gioco i carrarmati perdenti, sia che appartengano al Player attaccante sia che appartengano al Player difendente.
 
- 1.	Il Giocatore attaccante dichiara il numero Carrarmati con cui vuole attaccare. Questo numero deve essere compreso tra 1 e 3 e non deve superare il numero di Carrarmati presenti sul territorio attaccante meno uno.
+**Main Success Scenario:**
 
- 2.	Il Giocatore attaccato si difende con il numero massimo di Carrarmati possibile, numero che deve essere compreso tra 1 e 3, senza superare il numero di Carrarmati presenti sul territorio attaccato.
+ 1.	Il Player attaccante dichiara il numero carrarmati con cui vuole attaccare. Questo numero deve essere compreso tra 1 e 3 e non deve superare il numero di carrarmati presenti sul Territory attaccante meno uno.
 
- 3.	Il Giocatore attaccante lancia tanti dadi quanti sono i Carrarmati con cui attacca ed il risultato dei dadi viene messo in ordine decrescente.
+ 2.	Il Player attaccato si difende con il numero massimo di carrarmati possibile, numero che deve essere compreso tra 1 e 3, senza superare il numero di carrarmati presenti sul Territory attaccato.
 
- 4.	Il Giocatore attaccato lancia tanti dadi quanti sono i Carrarmati con cui si difende ed il risultato dei dadi viene messo in ordine decrescente.
+ 3.	Il Player attaccante lancia tanti Die quanti sono i carrarmati con cui attacca ed il risultato dei Die viene messo in ordine decrescente.
 
- 5.	I dadi vengono confrontati a coppie attaccante-attaccato, seguendo l’ordine precedentemente assegnato. Le coppie formate saranno pari al numero minore dei dadi lanciati.
+ 4.	Il Player attaccato lancia tanti Die quanti sono i carrarmati con cui si difende ed il risultato dei Die viene messo in ordine decrescente.
 
-	* L’attaccante vince lo scontro solo se il risultato del suo lancio è maggiore di quello dell’attaccato ed in questo caso l’attaccato perde un Carrarmato.
+ 5.	I Die vengono confrontati a coppie attaccante-attaccato, seguendo l’ordine precedentemente assegnato. Le coppie formate saranno pari al numero minore dei Die lanciati.
 
-	* L’attaccante perde lo scontro solo se il risultato del suo lancio è minore o uguale a quello dell’attaccato ed in questo caso l’attaccante perde un Carrarmato.
+	* L’attaccante vince lo scontro solo se il risultato del suo lancio è maggiore di quello dell’attaccato ed in questo caso l’attaccato perde un carrarmato.
 
-  6.	Un Territorio viene conquistato quando l’attaccato perde tutti i Carrarmati presenti su esso.
+	* L’attaccante perde lo scontro solo se il risultato del suo lancio è minore o uguale a quello dell’attaccato ed in questo caso l’attaccante perde un carrarmato.
 
-# Caso d'uso 3: Utilizzo dei bonus
+  6.	Un Territory viene conquistato quando l’attaccato perde tutti i carrarmati presenti su esso.
 
-**Scopo:** Ottenere Carrarmati bonus
+# Use Case 3: Bonus 
 
-**Livello:** Utente
+**Scope:** Ottenere Carrarmati bonus
 
-**Attore Principale:** Giocatore
+**Level:** User
+
+**Primary Actor:** Player
 
 **Stakeholders e Interessi:**
    
-   * Giocatore
+   * Player
 
-   * Carrarmati
+   * Card
 
-   * Carte
+**Preconditions:** 
 
-**Precondizioni:** 
+	* Una partita deve essere iniziata e all'inizio del turno del Player, se esso possiede almeno 3 Card che corrispondono a una di queste combinazioni: 
+                   . Con 3 Card con simbolo cannoni si ottengono 4 carrarmati bonus.
+                   . Con 3 Card con simbolo fanti si ottengono 6 carrarmati bonus.
+                   . Con 3 Card con simbolo cavalieri si ottengono 8 carrarmati bonus.
+                   . Con 3 Card con simboli diversi (fante, cavaliere e cannone) si ottengono 10 carrarmati bonus.
+                   . Con 2 Card con lo stesso simbolo e 1 jolly si ottengono 12 carrarmati bonus.
 
-	* Una partita deve essere iniziata e all'inizio del turno del Giocatore, se esso possiede almeno 3 Carte che corrispondono a una di queste combinazioni: 
-                   . Con 3 Carte con simbolo cannoni si ottengono 4 Carrarmati bonus.
-                   . Con 3 Carte con simbolo fanti si ottengono 6 Carrarmati bonus.
-                   . Con 3 Carte con simbolo cavalieri si ottengono 8 Carrarmati bonus.
-                   . Con 3 Carte con simboli diversi (fante, cavaliere e cannone) si ottengono 10 Carrarmati bonus.
-                   . Con 2 Carte con lo stesso simbolo e 1 jolly si ottengono 12 Carrarmati bonus.
+**Postconditions:** 
 
-**Postcondizioni:** 
+        * Il Player ottiene il numero di carrarmati corrispondente alla combinazione.
 
-        * Il Giocatore ottiene il numero di Carrarmati corrispondente alla combinazione.
+**Main Success Scenario**:
 
-**Scenario principale di successo**:
-
-         * Il Giocatore del turno decide se vuole scambiare le sue Carte con il numero di Carrarmati bonus corrispondente.
+         * Il Player del turno decide se vuole scambiare le sue Card con il numero di carrarmati bonus corrispondente.
 
 
    
