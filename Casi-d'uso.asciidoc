@@ -53,7 +53,7 @@ Ripetere il passo 5 fino a che un Player vince, raggiungendo così la sua Missio
 
 	* Territory
 
-	* Die
+	* Dice
 
 **Preconditions:** 
 
@@ -73,11 +73,11 @@ Ripetere il passo 5 fino a che un Player vince, raggiungendo così la sua Missio
 
  2.	Il Player attaccato si difende con il numero massimo di carrarmati possibile, numero che deve essere compreso tra 1 e 3, senza superare il numero di carrarmati presenti sul Territory attaccato.
 
- 3.	Il Player attaccante lancia tanti Die quanti sono i carrarmati con cui attacca ed il risultato dei Die viene messo in ordine decrescente.
+ 3.	Il Player attaccante lancia tanti Dice quanti sono i carrarmati con cui attacca ed il risultato dei Dice viene messo in ordine decrescente.
 
- 4.	Il Player attaccato lancia tanti Die quanti sono i carrarmati con cui si difende ed il risultato dei Die viene messo in ordine decrescente.
+ 4.	Il Player attaccato lancia tanti Dice quanti sono i carrarmati con cui si difende ed il risultato dei Dice viene messo in ordine decrescente.
 
- 5.	I Die vengono confrontati a coppie attaccante-attaccato, seguendo l’ordine precedentemente assegnato. Le coppie formate saranno pari al numero minore dei Die lanciati.
+ 5.	I Dice vengono confrontati a coppie attaccante-attaccato, seguendo l’ordine precedentemente assegnato. Le coppie formate saranno pari al numero minore dei Dice lanciati.
 
 	* L’attaccante vince lo scontro solo se il risultato del suo lancio è maggiore di quello dell’attaccato ed in questo caso l’attaccato perde un carrarmato.
 
