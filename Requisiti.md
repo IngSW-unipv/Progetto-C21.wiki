@@ -20,6 +20,35 @@ Il sistema deve:
 * in base al numero di giocatori assegnare il corretto numero di territori
 * in base al numero di giocatori assegnare il corretto numero di tank
 * mostrare il numero di tank presenti su ogni territorio
-* 
+* in un primo turno far posizionare tre tank per volta 
+* nei turni successivi le fasi di gioco verranno divise in tre:
+> * fase di draft
+> > * in questa fase il giocatore riceve un numero di tank pari a:
+> > > * il numero dei torritori posseduti diviso per tre (arrotondato per difetto)
+> > > * sommato al numero di tank bonus per ongi continente posseduto
+> > > * sommato al numero di tank bonus ottenuti dalla combinaizone di tre carte possedute dal giocatore
+> > * il giocatore deve posizionare tutti i tank ottenuti nei territori da lui posseduti poi può passare alla fase successiva
+> * fase di attack
+> > * il giocatore deve poter scegliere un suo territorio e successivamente un territorio avversario da attaccare
+> > * successivamente il giocatore deve scegliere il numero di dadi con cui attaccare 
+> > * in caso di vittoria il giocatore sceglie se spostare ulteriori tank nel territorio vinto
+> > * in caso di vittoria il giocatore riceve una carta
+> * fase di fortify
+> > * in questa fase il giocatore seleziona due territori in suo possesso e decide quanti tank spostare da uno all'altro
+* finite le tre fasi di gioco il turno passa al giocatore successivo
+* durante tutte le fasi di gioco l'utente deve poter visualizzare:
+> * il numero di tank posseduti
+> * il numero di territori posseduti
+> * il numero di carte possedute
+> * la missione da svolgere per vincere
+* quando un giocatore raggiunge la sua missione vince la partita
+* quando un giocatore vince appare una schermata di vittoria con i dati del giocatore vincente
 
 # Requisiti non funzionali
+### Requisiti di prodotto
+* l'interfaccia grafica deve ricordare la tavola da gioco del Risiko
+* le dinamiche del gioco devono essere più simili possibile al gioco da tavolo
+* il gioco deve essere facilemente compresnibile dall'utente
+
+### Requisiti organizzativi
+* il progetto deve essere sviluppato in Java
