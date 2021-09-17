@@ -13,7 +13,9 @@ La parte di view è gestita tramite FXML e JavaFX, implementate tramite SceneBui
 Richiama il menù iniziale di gioco dove l'untente inserisce i nomi dei giocatori e se sono AIPlayer o no. Inoltre dal menù iniziale si possono visualizzare le regole del gioco in italiano e in inglese. 
 Una volta inseriti il numero e il nome dei giocatori richiama la grafica della plancia di gioco e il GameController. 
 ### GameController
-Gestisce le fasi e i turni di gioco per i giocatori reali, collega fra loro i diversi controller
+Gestisce le fasi e i turni di gioco per i giocatori reali, collega fra loro i diversi controller. In qualsiasi momento può accendere o spegnere l'audio di gioco, richiama la schermata per visualizzare la missione del giocatore, richiama la finestra di info dei vari player, solo nella fase di Attack permette di aprire la finestra di attacco. Controlla che la missione sia stata completata e in caso di vittoria mostra la schermata di vittoria
+### AttackController 
+
 
 # Model
 
