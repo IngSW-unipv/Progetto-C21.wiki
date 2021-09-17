@@ -7,6 +7,4 @@ Questa architettura è divisa in tre parti:
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a0/MVC-Process.svg)
 
 ### Model
-La parte di Model contiene i dati dei player, dei territori, dei continenti, delle missioni e delle carte. 
-La classe **RisikoGame** 
 
