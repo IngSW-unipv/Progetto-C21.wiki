@@ -32,4 +32,4 @@ Gestisce i vari suoni di gioco durante le varie fasi
 In caso di vittoria mostra le informazioni dettagliate del player vincente e della missione che doveva svolgere
 
 # Model
-
+Nel model sono contenute le informazioni dei Player, delle carte, dei territori, dei continenti, delle missioni e dei dadi. La classe RisikoGame contiene tutte le informazioni di gioco necessarie
