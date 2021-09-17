@@ -6,5 +6,9 @@ Questa architettura è divisa in tre parti:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a0/MVC-Process.svg)
 
+### View
+La parte di view è gestita tramite FXML e JavaFX
+### Controller
+
 ### Model
 
