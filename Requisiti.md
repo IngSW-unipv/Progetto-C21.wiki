@@ -53,3 +53,4 @@ Il sistema deve:
 ### Requisiti organizzativi
 * il progetto deve essere sviluppato in Java
 * utilizzo di JavaFx e FXML per sviluppare la grafica
+* utilizzo di JUnit per lo svolgimento di alcuni test
