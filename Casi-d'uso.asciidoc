@@ -39,7 +39,7 @@
 
 Ripetere il passo 5 fino a che un Player vince, raggiungendo così la sua Mission.
 
-# Use Case 2: Attacking Phase
+# Use Case 2: Fase d'Attacco
 
 **Scope:** Meccaniche d’attacco
 
