@@ -1,4 +1,4 @@
-L'architettura del progetto è del tipo Model-View-Controller (MVC), l'obbiettivo di questa architettura è la separazione tra i dati, la loro rappresentazione e l'interazione da parte dell'utente. 
+L'architettura del progetto è del tipo Model-View-Controller (MVC), l'obiettivo di questa architettura è la separazione tra i dati, la loro rappresentazione e l'interazione da parte dell'utente. 
 Questa architettura è divisa in tre parti:
 * Model: si occupa di mantenere i dati e le operazioni che li manipolano
 * View: gestisce la parte di presentazione dei dati e gestisce l'interazione tra questi ultimi e l'utente
