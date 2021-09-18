@@ -1,6 +1,6 @@
 # Requisiti funzionali
 ### Requisiti utente
-Il sistema deve permettere di giocare una partita a Risiko. L'utente deve iniziare una partita inserendo il proprio nickname, quello di altri giocatori e eventuali palyer AI. Durante le fasi di gioco l'utente deve poter visualizzare:
+Il sistema deve permettere di giocare una partita a Risiko. L'utente deve iniziare una partita inserendo il proprio nickname, quello di altri giocatori e eventuali player AI. Durante le fasi di gioco l'utente deve poter visualizzare:
 * il numero di tank posseduti
 * il numero di territori posseduti
 * il numero di carte possedute
@@ -24,9 +24,9 @@ Il sistema deve:
 * nei turni successivi le fasi di gioco verranno divise in tre:
 > * fase di draft
 > > * in questa fase il giocatore riceve un numero di tank pari a:
-> > > * il numero dei torritori posseduti diviso per tre (arrotondato per difetto)
-> > > * sommato al numero di tank bonus per ongi continente posseduto
-> > > * sommato al numero di tank bonus ottenuti dalla combinaizone di tre carte possedute dal giocatore
+> > > * il numero dei territori posseduti diviso per tre (arrotondato per difetto)
+> > > * sommato al numero di tank bonus per ogni continente posseduto
+> > > * sommato al numero di tank bonus ottenuti dalla combinazione di tre carte possedute dal giocatore
 > > * il giocatore deve posizionare tutti i tank ottenuti nei territori da lui posseduti poi può passare alla fase successiva
 > * fase di attack
 > > * il giocatore deve poter scegliere un suo territorio e successivamente un territorio avversario da attaccare
@@ -48,7 +48,7 @@ Il sistema deve:
 ### Requisiti di prodotto
 * l'interfaccia grafica deve ricordare la tavola da gioco del Risiko
 * le dinamiche del gioco devono essere più simili possibile al gioco da tavolo
-* il gioco deve essere facilemente compresnibile dall'utente
+* il gioco deve essere facilmente comprensibile dall'utente
 
 ### Requisiti organizzativi
 * il progetto deve essere sviluppato in Java
