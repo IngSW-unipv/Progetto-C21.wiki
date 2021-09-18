@@ -3,28 +3,37 @@ Sono stati effettuati diversi test per mostrare alcune delle possibili combinazi
 
 ### testBattleWinP1()
 attaccante con 3 carri     esito dadi 6 6 5 
-difensore  con 2 carri	   esito dati 4 3 
-vittoria dell'attaccante
 
+difensore  con 2 carri	   esito dati 4 3 
+
+vittoria dell'attaccante
 
 ### testBattleWinP2()
 attaccante con 3 carri     esito dadi 3 2 1 
+
 difensore  con 2 carri	   esito dati 4 3 
+
 vittoria del difensore
 
 ### testBattleWinDefender()
 attaccante con 2 carri     esito dadi 3 2  
+
 difensore  con 2 carri	   esito dati 3 2 
+
 vittoria del difensore
 
 ### testBattleLost1()
 attaccante con 2 carri     esito dadi 3 3  
+
 difensore  con 2 carri	   esito dati 3 2 
+
 attaccante e difensore perdono un carro a testa
 
 ### testBattleLostAttacker3vs1()
 attaccante con 3 carri     esito dadi 5 4 1  
+
 difensore  con 1 carri	   esito dati 6 
+
 vittoria del difensore
 
 Questi test coprono una grossa fetta dei possibili esiti di una battaglia su Risiko.
