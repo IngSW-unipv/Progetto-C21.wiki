@@ -37,5 +37,4 @@ difensore  con 1 carri	   esito dati 6
 vittoria del difensore
 
 Questi test coprono una grossa fetta dei possibili esiti di una battaglia su Risiko.
-In tutti i casi e' necessario inserire gli esiti ordinati poiche' il metodo rollDices della classe DiceShaker
- che genera l'esito del lancio dei dadi si occupa di ordinarne il risultato ed esso viene chiamato prima del metodo battle
+In tutti i casi e' necessario inserire gli esiti ordinati poiche' il metodo rollDices della classe DiceShaker che genera l'esito del lancio dei dadi si occupa di ordinarne il risultato ed esso viene chiamato prima del metodo battle
