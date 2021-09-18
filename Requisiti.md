@@ -31,8 +31,8 @@ Il sistema deve:
 > * fase di attack
 > > * il giocatore deve poter scegliere un suo territorio e successivamente un territorio avversario da attaccare
 > > * successivamente il giocatore deve scegliere il numero di dadi con cui attaccare 
-> > * in caso di vittoria il giocatore sceglie se spostare ulteriori tank nel territorio vinto
-> > * in caso di vittoria il giocatore riceve una carta
+> > * in caso di conquista il giocatore sceglie se spostare ulteriori tank nel territorio vinto
+> > * in caso di conquista il giocatore riceve una carta
 > * fase di fortify
 > > * in questa fase il giocatore seleziona due territori in suo possesso e decide quanti tank spostare da uno all'altro
 * finite le tre fasi di gioco il turno passa al giocatore successivo
