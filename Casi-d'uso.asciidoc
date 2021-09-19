@@ -9,7 +9,7 @@
 
 **Preconditions**: I Player per una partita devono essere minimo 3 e massimo 6. Nel caso non ci fossero abbastanza Player verranno inserite una o più IA.
 
-**Postconditions**: La partita termina e vengono visualizzati il nome del vincitore, la sua Mission e la classifica dei Player che hanno partecipato alla partita.
+**Postconditions**: La partita termina e vengono visualizzati il nome del vincitore, la sua Mission, il numero totale dei suoi carrarmati, dei suoi Territory e dei suoi continenti.
 
 
 **Main Success Scenario**:
